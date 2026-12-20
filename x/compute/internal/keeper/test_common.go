@@ -329,7 +329,7 @@ func CreateTestInput(t *testing.T, isCheckTx bool, supportedFeatures string, enc
 		govtypes.StoreKey, paramstypes.StoreKey, ibchost.StoreKey, upgradetypes.StoreKey,
 		evidencetypes.StoreKey, ibctransfertypes.StoreKey,
 		capabilitytypes.StoreKey, feegrant.StoreKey, authzkeeper.StoreKey,
-		wasmtypes.StoreKey,
+		wasmtypes.StoreKey, registration.StoreKey,
 	)
 
 	db := dbm.NewMemDB()
