@@ -1,5 +1,9 @@
 # CHANGELOG
 
+# Unreleased
+
+- A whitelist proposal can be applied once. `MsgUpdateMachineWhitelist` for an already-applied proposal is rejected instead of appending another machine entry.
+
 # 1.27.2
 
 - Empty upgrade handler for a later halt on a chain that already applied v1.27.1.
